@@ -79,7 +79,7 @@ PyGame 2.0 o superior
 ## 📦 Instalación
 
 Clona este repositorio:
-git clone https://github.com/tu-usuario/space-defender.git
+git clone https://github.com/Vrilli/spaces_game.git
 cd space-defender
 Instala las dependencias:
 pip install pygame
